@@ -1,0 +1,6 @@
+google-play-scraper #mengambil data apk dan review dari Google Play Stor
+pandas #mengolah,membersihkan,dan analisa data dlm bentuk tabel
+vaderSentiment #analisis sentimen teks (positif/negatif/netral)
+openpyxl #baca,buat,edit file excel
+matplotlib #buat visualisasi grafik data (grafik/batang/pie chart)
+seaborn #buat visualisasi yg lbh menarik dan mudah dibanding matplotlib
